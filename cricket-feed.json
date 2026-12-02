@@ -1,6 +1,6 @@
 {
   "matches": [
-           {
+               {
       "team1": {
         "name": "Australia",
         "code": "CDI",
@@ -15,7 +15,39 @@
       "type": "🏆 5th T20I",
       "time": "26/12/02 14:00:00",
       "redirectUrl": "https://www.yashintv.xyz/p/m20.html"
-    }                                                                                                                                                                                                                                                                                            
+    },
+               {
+      "team1": {
+        "name": "Nepal",
+        "code": "CDI",
+        "img": "https://img.singhs.com.np/cricket/nepal.png"
+      },
+      "team2": {
+        "name": "Italy",
+        "code": "ecd",
+        "img": "https://img.singhs.com.np/cricket/italy.png"
+      },
+      "status": "Upcoming",
+      "type": "🏆 ICC CWC Qualifier Plyoffs",
+      "time": "26/12/04 09:00:00",
+      "redirectUrl": "https://www.yashintv.xyz/p/m20.html"
+    },
+                   {
+      "team1": {
+        "name": "Nepal",
+        "code": "CDI",
+        "img": "https://img.singhs.com.np/cricket/nepal.png"
+      },
+      "team2": {
+        "name": "Uganda",
+        "code": "ecd",
+        "img": "https://img.singhs.com.np/cricket/uganda.png"
+      },
+      "status": "Upcoming",
+      "type": "🏆 ICC CWC Qualifier Plyoffs",
+      "time": "26/12/06 09:00:00",
+      "redirectUrl": "https://www.yashintv.xyz/p/m20.html"
+    }
   ]
 }
     
