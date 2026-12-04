@@ -34,6 +34,22 @@
     },
                    {
       "team1": {
+        "name": "Nepal-A",
+        "code": "CDI",
+        "img": "https://img.singhs.com.np/cricket/nepal.png"
+      },
+      "team2": {
+        "name": "Bhutan",
+        "code": "ecd",
+        "img": "https://img.singhs.com.np/team/95800.png"
+      },
+      "status": "Upcoming",
+      "type": "🏆 Gelephu Mens T20",
+      "time": "26/12/04 09:00:00",
+      "redirectUrl": "https://www.yashintv.xyz/p/m20.html"
+    },
+                   {
+      "team1": {
         "name": "Nepal",
         "code": "CDI",
         "img": "https://img.singhs.com.np/cricket/nepal.png"
