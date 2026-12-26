@@ -1,35 +1,19 @@
 {
   "matches": [
-                                   {
-      "team1": {
-        "name": "Adelaide Strikers",
-        "code": "CDI",
-        "img": "https://img.singhs.com.np/cricket/adelaidestrikers.png"
-      },
-      "team2": {
-        "name": "Sydney Thunder",
-        "code": "ecd",
-        "img": "https://img.singhs.com.np/cricket/sydneythunder.png"
-      },
-      "status": "Ended",
-      "type": "🏆 Big Bash League",
-      "time": "26/12/23 14:00:00",
-      "redirectUrl": "https://www.yashintv.xyz/p/m20.html"
-    },
                                        {
       "team1": {
-        "name": "Renegades",
+        "name": "Perth Scorchers",
         "code": "CDI",
-        "img": "https://img.singhs.com.np/cricket/melbournerenegades.png"
+        "img": "https://img.singhs.com.np/cricket/perthscorchers.png"
       },
       "team2": {
-        "name": "Hobart Hurricanes",
+        "name": "Melbourne Stars",
         "code": "ecd",
-        "img": "https://img.singhs.com.np/cricket/hobarthurricanes.png"
+        "img": "https://img.singhs.com.np/cricket/melbournestars.png"
       },
-      "status": "Ended",
+      "status": "Upcoming",
       "type": "🏆 Big Bash League",
-      "time": "26/12/24 14:00:00",
+      "time": "26/12/26 16:00:00",
       "redirectUrl": "https://www.yashintv.xyz/p/m20.html"
     },
                                    {
